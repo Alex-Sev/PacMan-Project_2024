@@ -1,0 +1,19 @@
+# Clang format generator: https://zed0.co.uk/clang-format-configurator/
+---
+BasedOnStyle: Google
+---
+Language: Cpp
+AllowShortFunctionsOnASingleLine: None
+AllowShortIfStatementsOnASingleLine: false
+AllowShortLambdasOnASingleLine: Empty
+AccessModifierOffset: -1
+AlignEscapedNewlines: Left
+DerivePointerAlignment: false
+PointerAlignment: Left
+ReferenceAlignment: Left
+IncludeBlocks: Preserve
+SortIncludes: CaseSensitive
+SortUsingDeclarations: false
+PackConstructorInitializers: Never
+BreakConstructorInitializers: BeforeColon
+BreakInheritanceList: AfterComma
